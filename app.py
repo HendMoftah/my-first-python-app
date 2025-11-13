@@ -26,9 +26,16 @@ def main():
         elif choice == '3':
             print("Goodbye!")
             break
+        # Add this to your calculator options
+        elif choice == '3':
+            num1 = float(input("Enter first number: "))
+            num2 = float(input("Enter second number: "))
+            result = num1 * num2
+            print(f"Result: {num1} * {num2} = {result}")
             
         else:
             print("Invalid choice. Please try again.")
+        
 
 if __name__ == "__main__":
     main()
